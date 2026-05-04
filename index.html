@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #1a1a2e;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+    }
+    .row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .btn {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 12px;
+      border: none;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: bold;
+      color: white;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .green { background-color: #28a745; }
+    .blue  { background-color: #1a73e8; }
+    .red   { background-color: #e53935; }
+  </style>
+</head>
+<body>
+
+  <!-- Row 1: Green buttons -->
+  <div class="row">
+    <a class="btn green" href="https://facebook.com/YOURPAGE" target="_blank">
+      📱 Facebook <span>↗</span>
+    </a>
+    <a class="btn green" href="https://t.me/YOURCHANNEL" target="_blank">
+      📱 Telegram <span>↗</span>
+    </a>
+  </div>
+
+  <!-- Row 2: Blue buttons -->
+  <div class="row">
+    <a class="btn blue" href="https://t.me/YOURGROUP" target="_blank">
+      📱 Telegram J... <span>↗</span>
+    </a>
+    <a class="btn blue" href="https://wa.me/YOURNUMBER" target="_blank">
+      📱 WhatsApp <span>↗</span>
+    </a>
+  </div>
+
+  <!-- Row 3: Red full width -->
+  <div class="row">
+    <a class="btn red" href="https://t.me/YOURSUPPORT" target="_blank">
+      👩‍💻 24 horas online atendimento <span>↗</span>
+    </a>
+  </div>
+
+  <script>
+    const tg = window.Telegram.WebApp;
+    tg.expand();
+    tg.ready();
+  </script>
+
+</body>
+</html>
